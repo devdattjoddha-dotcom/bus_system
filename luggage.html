@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devdatt Travels - Luggage & Delivery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Sticky Header -->
+    <header class="sticky-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">Devdatt Travels</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="buses.html" class="nav-link">Buses</a></li>
+                    <li><a href="luggage.html" class="nav-link active">Luggage</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="book-now-btn">Book Now</button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="luggage-section reveal-on-scroll">
+            <div class="container">
+                <h2 class="section-title">Luggage & Parcel Delivery</h2>
+                <p class="section-subtitle">We offer reliable and affordable luggage and parcel services for your convenience.</p>
+
+                <div class="luggage-info-table-container">
+                    <table class="luggage-table fade-in">
+                        <thead>
+                            <tr>
+                                <th>Service</th>
+                                <th>Description</th>
+                                <th>Price</th>
+                                <th><i class="fas fa-tags"></i></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><i class="fas fa-suitcase-rolling"></i> Small Bag</td>
+                                <td>Personal bag or small suitcase (up to 10kg)</td>
+                                <td>₹100</td>
+                                <td><span class="badge yellow-bg">Traveler</span></td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-suitcase"></i> Medium Bag</td>
+                                <td>Medium-sized luggage (10-20kg)</td>
+                                <td>₹200</td>
+                                <td><span class="badge yellow-bg">Traveler</span></td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-box"></i> Large Bag</td>
+                                <td>Large suitcase or heavy luggage (20-30kg)</td>
+                                <td>₹350</td>
+                                <td><span class="badge yellow-bg">Traveler</span></td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-dolly"></i> Parcel Delivery</td>
+                                <td>Per kilogram for courier services</td>
+                                <td>₹50 / kg</td>
+                                <td><span class="badge teal-bg">Delivery</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="luggage-notes">
+                    <h4>Important Notes:</h4>
+                    <ul>
+                        <li><i class="fas fa-circle-info"></i> All luggage is subject to inspection and weight limits.</li>
+                        <li><i class="fas fa-circle-info"></i> Prices are for standard-sized items; oversized items may incur additional charges.</li>
+                        <li><i class="fas fa-circle-info"></i> For parcel delivery, please contact our office in advance.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="buses.html">Buses</a></li>
+                    <li><a href="luggage.html">Luggage</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Devdatt Lane, Ahmedabad, India</p>
+                <p><i class="fas fa-phone-alt"></i> +91 98765 43210</p>
+                <p><i class="fas fa-envelope"></i> info@devdatttravels.com</p>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <p>&copy; 2024 Devdatt Travels. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Seat Booking Modal -->
+    <div id="seat-booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <div class="modal-header">
+                <h3 id="modal-title">Select Your Seat</h3>
+                <p id="modal-subtitle">Route: <span id="modal-route"></span></p>
+            </div>
+            <div class="modal-body">
+                <div class="seat-map-container" id="seat-map">
+                    <!-- Seat map will be generated here -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="book-seats-btn" class="cta-button">Book Selected Seats</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast/Snackbar Notification -->
+    <div id="snackbar"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
